@@ -1,0 +1,38 @@
+---
+section: newsletter
+section_name: Newsletter 精选
+date: 2026-12-15 08:30:00 -0800
+title: "Newsletter 精选 — 2026-12-15"
+excerpt: "Nvidia改租赁芯片，甘肃地震与稀土短缺，Google快速发布翻身，Anthropic解锁考验，荷兰反对MATCH Act，Monzo融资近5亿美元；含12-13/14未报期。"
+items:
+  - title: "Money Stuff"
+    role: "Matt Levine · Bloomberg"
+    summary: "Nvidia 租赁：Levine 以约 10 万亿美元量级打比方，AI 公司须先巨额融资买芯片再卖「智能」，芯片抵押类 AI 债务已逾 2000 亿美元。Nvidia 毛利率约 75%，上季收入 1158 亿美元、净利润 653 亿美元（56%）；其系统占许多数据中心成本逾 50%，AI 建设前期成本约 40% 是它的毛利。Jensen Huang 对众议院情报委员会表示将保留供给海外区域云商的电脑所有权，防技术非法流向中国，超大规模云商不在内。改租赁可减轻新云商借债压力，Nvidia 本就是最自然的融资者，但收入确认变慢、要承担残值风险。 Rocket Money：FTC 联同五州指控这家帮人取消订阅的应用宣称年省逾 700 美元，自身数据却显示多数人毫无节省，Premium 取消流程多达 15 页；以 2750 万美元和解。 GameStop：5 月曾提出约 560 亿美元一半现金一半股票收购 eBay，当时市值仅约 120 亿美元；如今登记市价增发最多 6 亿股（现有约 5.049 亿股，此前已售 1.4 亿股募约 35 亿美元），可能用于收购现金部分，股价上周四 25.23 美元跌至周五 20.80 美元。逻辑是把股票卖给更信 Ryan Cohen 的自家股东，先把自己变大。 Anthropic 首位主要投资者、Skype 联合创始人 Jaan Tallinn 警告「pacing the frontier」放缓方案仍不足以让安全追上能力；另有 Dario Amodei 与马 Calypso 商量重大决定，及 Goldman、SpaceX-Tesla 合并谈判失败、CMBS 100% 损失等链接集锦。"
+    url: "https://www.bloomberg.com/newsletters"
+    link_label: "在线版"
+  - title: "NYT Global Update"
+    role: "The New York Times"
+    summary: "12-13 新增：Trump 再次会见 Xi Jinping 想遏制中国核武库、推动所谓「denuclearization」，新证据却显示中国加速核扩充；伊朗战争能源一条与 12-12 期重复。 12-14：G.M. 与 Ford 以低成本电池追赶中国电动车，仍依赖中国供应商；36 分钟音频称中国先进芯片困境源于一切本土自建，美国靠全球供应链。薯条、棺材、汽车等第二次「China Shock」令欧洲警觉，Xi Jinping 警告欧洲勿排除中国、把贸易投诉淡化为暂时困难，欧洲对华逆差已逾每天 10 亿美元。 甘肃 5.4 级地震数十人死亡、数千房屋受损，救援受冰冻阻碍。观点称美国 AI 若输中国，不会因监管过度，而是没保护好实验室。稀土短缺抬高 Trump-Xi 会晤利害：部分金属价格涨至中国价格 100 多倍，或威胁 Nvidia 先进芯片。被拘留学者家属寄望 Trump：两国一边争取对方科学家，一边都以看似薄弱的指控逮捕学者。核武一条与 12-13 重复。"
+    url: "https://www.nytimes.com"
+    link_label: "在线版"
+  - title: "Lenny's Newsletter"
+    role: "Lenny Rachitsky"
+    summary: "12-14：Claire 72 小时实测 GPT-6.3 Astra 与 Codex Persistent Mode，后者把任务拉到数小时甚至整夜、解决 GPT-6.2 过早放弃；三个项目合计删近 25 万行代码，一次整夜 70 个子代理删 11.7 万行、新增 6.4 万行、8000 个测试仍过。框架：Astra 是出色工程师、差劲的产品战略家，适合定义清楚的规格；简单任务关 Persistent Mode，长任务用 side chats 留上下文，视觉风格写成 skill 复用。 Metaview 的 Nick Mayhew：不到一年周度 AI 使用率从低于 20% 升至 88%，关键是按人、部门、产品和工具追踪实际用途而非数许可证；无 SQL 背景的运营与财务团队用 Claude Code 建分析仓库、MCP 数据库取代主电子表格。内部 Slack 代理 Rook 在 3500 次会话中协助合并 1600 多个 PR，下一步是把简单任务路由给更便宜模型。 12-15：DeepMind 负责 Gemini 后训练的 Melvin Johnson 说 Google 翻身来自重新快速发布——2.5、3.0、3.1 放慢后用 3.6、3.7、3.8 练手，再以两到三周间隔推 Argon、Carbon、Hydrogen、Neon。Neon 刻意用原始能力换手感，行为指标首次多于能力指标，宁舍 2% 能力换好用。做法：认真看 X 尖锐批评、把投诉映射到内部 evals；让设计师迭代教模型品味，俗套轨迹变强化学习惩罚、最佳作品变训练数据。他说按几年前的定义现在已到 AGI，只是门槛不断移动。"
+    url: "https://www.lennysnewsletter.com/p/google-is-cooking"
+    link_label: "在线版"
+  - title: "Opening Bell Daily"
+    role: "Phil Rosen"
+    summary: "12-14：AI 交易承压、电影股领跑，2026 年迄今 AMC +136%、Cinemark +73%、IMAX +38%，高于 SOXX +27% 和标普 500 +3%。AMC 第三季度美国观影升 23% 至 5210 万，Cinemark 升 13% 至 3740 万，国内票房 93 亿美元同比 +17%；AMC 转盈 1.09 亿美元，Cinemark 净利润 1.23 亿美元，IMAX 收入 +64% 至创纪录 1.75 亿美元。保留意见：IMAX 仍比 9 月高点低约 10%，AMC 调整后仍比 2021 高点低约 99%。Nvidia 周五收 127.53 美元、今年 -32%；Broadcom +8.7%，xAI 或为其第五家定制芯片客户。 12-15：Anthropic 上市后第一次真正考验。21 位分析师开始覆盖且全部买入，Citi 目标价 185 美元最高；股价周一逆市 +1.3% 至 123.21 美元，比 83 美元 IPO 价高 48%，盘中新高 131.18 美元。当天最多 3.03 亿股早期持有人股票可售（略多于已发行 2%），1 月 5 日、1 月 19 日、2 月 2 日及全年业绩后还有解锁；解锁不等于自动卖出，联合创始人最早 2027 年春才能卖。12 月 21 日加入 Nasdaq-100 带来被动买盘。Oracle 云收入 +80% 至 143 亿美元、总收入 +38% 至 221 亿美元；Microsoft 在 Azure 约 11 小时故障后跌逾 2%，Stellantis 跌 8%。"
+    url: "https://www.openingbelldaily.com"
+    link_label: "在线版"
+  - title: "Morning Brew"
+    role: "Morning Brew"
+    summary: "12-14：年初至今纳指 +1.49%、标普 +3.22%、比特币 -45.88%；Chewy 宣布 150 亿美元宠物医疗计划。迈阿密 G20 为 2009 年以来首次在美国举行，议题 AI、放松监管与能源供应链；万斯呼吁企业以工资、福利和股权与员工分享 AI 收益，特朗普将与习近平讨论延长 1 月到期的贸易休战。白宫就房贷欺诈指控听证 Lisa Cook，她 15 个月来未被起诉；参议院本周质询 Howard Lutnick 任内 80 万颗 Nvidia 芯片如何流入中国。美国黄金奇异果 2026 年销量逾 8600 万个、+40%。甘肃 5.4 级地震至少 61 人死亡；加拿大与印度削减或取消 95% 双边贸易关税。 12-15：纳指 -1.18%、标普 -1.16%、比特币 -4.77%；Stellantis -8.08% 至纪录低点、临时停产北美九家工厂。荷兰首相 Rob Jetten 在 G20 反对美国 MATCH Act（扩大对华芯片设备限制、在华设备维修须许可）；ASML 约 20% 业务来自中国，JPMorgan 估计或损失高达 85 亿美元销售。最高法院拒绝受理得州和路易斯安那州教室十诫案。巴菲特遗嘱：近 1600 亿美元 Berkshire 股票进家族基金会做慈善，妻子 1 亿美元、三个孩子各 2000 万美元、总部工作逾 6 个月者至少 10 万美元。政府承认对 Lisa Cook 没有进行中的刑事调查。Section 分析 3208 次高管通话，2900 次有人表达 AI 担忧、30% 提 ROI。Oracle 云收入 +80% 至 143 亿美元；OpenAI 推语音控制电脑的 Skydive。"
+    url: "https://www.morningbrew.com"
+    link_label: "在线版"
+  - title: "Dealroom Daily Deal"
+    role: "Dealroom"
+    summary: "12-14：Calcalist 报道德国接近与以色列 Elbit Systems 达成估计 60 亿至 70 亿欧元精确火箭协议、由 Diehl 在德国生产，如签署将成以色列防务公司历来最大合同；WSJ 称 AstraZeneca 接近以逾 105 亿美元、约每股 130 美元收购 Rhythm。Nscale 的 AI 合同达 1060 亿美元但只有 64 亿美元已上线；ERCOT 称排队接入得州电网的数据中心 67% 没有客户；Wonderful 的 ARR 达 1.25 亿美元。Chart of the day：Revolut 占 Index Ventures 估计 229 亿美元持仓的 21%。Just raised：Daimon Robotics（深圳）4490 万美元、AheadForm（中国）1500 万美元、PulpoSemi（Midleton）1050 万美元，原文未列轮次。Just founded：伦敦 Breakspec 用 AI 审查 FPGA RTL 代码，旧金山 Isochronic 做自主智能体决策控制基础设施。 12-15：伦敦 Monzo 融资近 5 亿美元、估值 94 亿美元，D. E. Shaw Ventures 领投，客户逾 1700 万。ClickHouse 以 250 亿美元估值融资 5 亿美元 E 轮；Perplexity 在 Nvidia 参与的一轮中估值 350 亿美元、金额未披露，收入同比增至 4.5 倍、现金消耗降 47%；CrowdStrike 据报接近以 3.5 亿至 4 亿美元收购 Novee，尚未宣布。Chart of the day 为按收入增长划分的顶级四分位 VC 入场倍数，邮件正文未给具体倍数。Just raised：Monzo Bank（伦敦）4.99 亿美元、Antares（洛杉矶）4.65 亿美元 D 轮股权加债务估值 40 亿美元、Setpoint（奥斯汀）3.3 亿美元。Just founded：柏林 Thellma 做企业法务 AI 监管情报，旧金山 Maglev 把 AI 智能体连接至制造业。"
+    url: "https://dealroom.co"
+    link_label: "在线版"
+---
