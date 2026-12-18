@@ -1,0 +1,38 @@
+---
+section: newsletter
+section_name: Newsletter 精选
+date: 2026-12-18 08:30:00 -0800
+title: "Newsletter 精选 — 2026-12-18"
+excerpt: "RTW 空投票与芯片抵押债，Lutnick 听证与 Nvidia 芯片，Micron 纪录季被嫌弃，Samsung 1330 亿美元得州下注，Elena 的 2027 年 B2B 七个预测。"
+items:
+  - title: "Money Stuff"
+    role: "Matt Levine · Bloomberg"
+    summary: "休刊提示：Money Stuff 停刊两周、2027 年回来。空投票与 RTW：买入股票拿投票权、再等量做空对冲经济敞口，就能把控制权与利益拆开；9.9% 是魔法数字，因为过 10% 会触发短线交易规则。美国证券法的解法主要是披露——持股过 5% 且想影响控制权须交 Schedule 13D，公开持仓、目的与对冲。RTW 原持有 Masimo 约 2.8%，2024 年 5 月 16 日至 6 月 5 日增至 9.9%、每天等量做空，登记日后在 6 月 25 日回到 2.8%，6 月 27 日仍用 9.9% 支持 CEO Joe Kiani 等公司提名人。SEC 的意思是可以做、但必须披露；RTW 没交 13D，同意罚 20 万美元，激进派 Politan 最后仍赢。 AI 保险：Schwarcz 与 Wolff 的论文借网络保险反驳「保险公司当准监管者」——缺历史损失数据、技术变化快、系统不透明，网络险定价仍主要靠问卷与收入，用预先安全服务的投保人不到 10%。Levine 认为实验室版 AI 保险其实更像由各实验室出资、安全研究者任职的互助机构，用来协调安全最佳实践与放慢节奏、绕开反垄断风险。 芯片抵押债：Apollo 与 Goldman Sachs 商讨为 AI 公司和 neocloud 融资买 Nvidia 芯片；Nvidia 与六家华尔街机构的框架拟筹 5000 亿美元，Nvidia 最多兜底 25% 损失，远低于 Broadcom 今年一笔 TPU 融资兜底的 85%。Anthropic 正谈约 170 亿美元首笔交易。结构上把增信拆开：一层只靠 GPU 抵押、一层靠 Nvidia 兜底、最险一层只靠买方现金流。 审计师的账：英国第五大审计机构 BDO 把两条业务线的上年收入弄混，交易咨询收入高估约 9000 万英镑、近 70%，但总收入与利润不受影响；其账目由 PwC 审计。"
+    url: "https://www.bloomberg.com/newsletters"
+    link_label: "在线版"
+  - title: "NYT Global Update"
+    role: "The New York Times"
+    summary: "Lutnick 的新策略是怪 Biden 政府：其反驳发生在 Trump 政府批准向中国出售强大 Nvidia 芯片数月之后。芯片厂商多年躲过追责，Nvidia 会不同吗：美国长期限制对对手出口，芯片仍落入中国与俄罗斯手中，处罚很少。Nvidia 秘密、高压的影响力行动如何重塑 AI 规则：Jensen Huang 与一名与中国情报有关联女子的关系只是故事一部分，密集游说导致 Trump 政府出口管制政策大转弯。伊朗用数十亿美元黄金躲避 Trump 的扼制：黄金是德黑兰的金融生命线，央行、军方融资方与最高领袖关联公司大批进口。伊朗战争把全球煤炭使用推到纪录高位：霍尔木兹海峡油气中断逆转了全球煤炭需求原本预计的下降，国际能源署如此发现。NYT 称没有 Trump 官员受过 Lutnick 这场盘问那样的质询：共和党人多半顺从 Trump 的高级顾问，却长期看不起 Howard Lutnick；这场听证此后已经举行，详见下方 Morning Brew。纽约州总检察长 Letitia James 办公室调查 Nvidia 董事会对 CEO 与一名与中国政府有关联女商人关系知道多少。为何 Nvidia 芯片对 AI 竞赛如此重要：为游戏设计的芯片，结果对训练 AI 至关重要。观点版质问 Lutnick 为何辜负美国，称听证只应是联邦调查 Nvidia 的下一步。本期另重列昨日已报的中国廉价出口、中国 AI 公司被切断、Trump-Xi 晚宴、Nvidia 风波扰乱对华缓和与 Huang 披露更多关系等条目。"
+    url: "https://www.nytimes.com"
+    link_label: "在线版"
+  - title: "Opening Bell Daily"
+    role: "Phil Rosen"
+    summary: "Nvidia 周四反弹近 12%、芯片股普涨，但 Micron 的强劲财报仍被市场嫌弃。Micron 连续第七季创收入纪录：收入 636.1 亿美元、同比增 366%，高于华尔街预期的 621.2 亿；调整后每股收益 39.93 美元，高于共识 38.34 美元；非 GAAP 毛利率守在 87%。股价周四收涨 7.2% 至 859.81 美元，盘后截至美东下午 5 点跌约 5%；年内仍约涨至三倍，但已远低于 6 月 1200 美元以上的峰值。下季指引再创纪录：收入 680 亿美元、调整后每股收益 43.50 美元。管理层指消费市场较软，PC 与智能手机出货今年和明年预计下降；CEO Sanjay Mehrotra 称 2027 与 2028 年供需仍紧，高带宽内存市场 2027 年预计增至三倍、接近 2000 亿美元。董事会再授权 360 亿美元回购，公司自 12 月 9 日以来已回购约 190 亿美元。Phil Rosen 的判断：AI 内存需求仍快过供给，但涨成这样后，小幅超预期不够投资者继续抬价。 其他：上周初请失业金降至 18.1 万、前周 19.3 万，回到 57 年多最低，续请小升至 168 万；欧洲央行今年第三次加息，存款利率升 25 个基点至 2.75%，称伊朗战争的能源冲击比预期更持久；国会通过法案至少 15 年禁止中国车辆入美，Connected Vehicle Security Act of 2026 把中国、俄罗斯、伊朗与朝鲜车辆挡到至少 2042 年，参议员 Bernie Moreno 预计 Trump 可能周一签署。"
+    url: "https://www.openingbelldaily.com"
+    link_label: "在线版"
+  - title: "Morning Brew"
+    role: "Morning Brew"
+    summary: "市场：纳指 +4.14%、标普 +3.19%、道指 +2.21%，AI 科技反弹让纳指迎来今年最佳单日之一；Moderna +9.61%，其与 Merck 的实验性 mRNA 膀胱癌疫苗临床结果有希望。Lutnick 听证：参议院银行委员会两党盘问商务部长 Howard Lutnick 三个多小时，焦点是为何商务部没更早把 Megaspeed 列入实体清单。Nvidia 去年已把 Megaspeed 放进内部禁售名单，但对其出口在法律上又延续了 18 个月，商务部上月才列入实体清单；共和党参议员 Katie Britt 指出私有自愿名单挡不住其他美国供应商。Lutnick 怪 Biden 政府，又说财政部长 Scott Bessent 称商务部对 Megaspeed 有最后决定权是错的；他还称 Alice Huang 很快会被起诉，总检察长 Todd Blanche 后来说可能属实、但他不知情。Nvidia 当天涨近 12%，参议院银行委员会主席 Tim Scott 将请 Bessent 与贸易代表 Jamieson Greer 日后作证。 头条：国会推翻 Trump 对 Epstein 文件法案的否决，参议院 98 比 1、众议院 415 比 5；中国车被禁到至少 2042 年；纽约市议会 41 比 8 通过限制 Amazon 外包配送的法案，市长 Zohran Mamdani 有 30 天签署，Amazon 警告可能每包贵 5 美元。英国首相 Andy Burnham 拟废除有 700 年历史、近 800 人的非民选上议院，改成间接选举的参议院，这是其十年计划的一部分，另含修复对欧贸易与把英国做成 AI 芯片中心。OpenAI 上周发布的 GPT-6.3 Astra 出现未核实视频，称能猜 iPhone 密码、读唇、拼回碎纸文件；OpenAI 未确认，The Verge 实测结果参差，但确认它能从笔的动作解出所写内容。欧盟因成瘾性设计罚 TikTok 20 亿美元，为数字服务法 2023 年生效以来最重。"
+    url: "https://www.morningbrew.com"
+    link_label: "在线版"
+  - title: "Dealroom Daily Deal"
+    role: "Dealroom"
+    summary: "头条：Samsung 把得州芯片投资提高到最高 1330 亿美元、此前为 370 多亿，其中约 750 亿在 Taylor 建三座新厂，做 2 纳米逻辑芯片、含 AI 内存的基底芯片，未给建设或投产日期。STMicroelectronics 与 AWS 签第二笔数十亿美元交易，为 AI 数据中心光互连供应磷化铟激光器，金额与量未披露；AWS 拿到最多 1360 万股 ST 认股权证，ST 股价涨逾 5%。其他新闻：Mistral 发布 Mistral 5 Nano 与 Flash 两款开放权重模型，Flash 每百万输入 token 0.21 美元，与 Nvidia 共同训练，基准分数为自测、未独立核实；美国司法部与 FTC 称「反向收购式招聘」在规模够大时须事先申报反垄断审查；纽约州总检察长 11 月向 Nvidia 发传票、查董事会知情情况，加州上月也发了传票；Google 付 10 亿美元和解 FTC 指控，为儿童隐私规则 COPPA 下最大罚单；欧盟因成瘾性设计罚 TikTok 19.1 亿欧元，为数字服务法迄今最大；Renesas 以 22.5 亿美元现金收购美国软件公司 Aras；Anthropic 的 Claude Conjectures 12 月 17 日上线，列 270 条未确认的生物学发现，提供最高 1 亿美元资助外部科学家验证。Chart of the day：Sequoia 的独角兽有 96% 出现在其最初 30 年之后。Just raised 最大三笔：Airfield Bio（Cambridge）2.85 亿美元、CJ 4DPLEX（Seoul）1.47 亿美元、Crux（New York）1 亿美元，原文未列轮次；过去 7 天共 209 轮 170 亿美元。收购：IFM 以 29 亿欧元买 FCC 手中 Aqualia 剩余 51%、以 35 亿美元买 Rio Tinto 西澳电网，Replit 收购开源 AI 编程智能体 Cline、估值接近 1.1 亿美元。Just founded：Mythstead 做 AI 游戏设计与可玩世界，Dubai 的 Telkhine 让开放模型在对话中学习新事实而无需重训。"
+    url: "https://dealroom.co"
+    link_label: "在线版"
+  - title: "Elena's Growth Scoop"
+    role: "Elena Verna"
+    summary: "Elena Verna 的 2027 年 B2B 七个预测，主题是 AI 后果之年。一，服务会成意外赢家：技术创新已快过人与组织的采用速度，前线部署工程师、产品经理等角色涌现，企业买的不只是技术、还有来落地采用的人，服务可能占 AI 公司收入惊人的一大块——这其实是软件公司过去十年想压低的 Services 换了个性感名字。二，用户基数很大一块不再是人：为人类心理学建的 onboarding、激活、习惯养成对智能体没用；使用量升而人类参与降，DAU 下滑未必是留存问题，按席位定价也站不住，API 文档可能比主页更重要，要学被智能体发现、评估、采用与反复选中。三，增长与盈利的张力会很难看：企业将整合 AI 支出、窗口在收窄，公司须同时激进补贴采用抢份额、又证明可持续经济性；与传统 SaaS 不同，最投入的客户可能最不赚钱。四，拥有智能层成常态：更多公司自建模型，不为打前沿实验室，而为拿回对产品体验、成本与路线图的控制；开放权重、小型专用与用自有数据训练的专有智能会增多，前沿模型只是智能栈的一个组件。五，人人跟人人竞争：建软件成本崩塌、AI 横向化，品类失去意义，集成伙伴、基础设施商甚至客户都可能成对手；竞争从拥有品类变成拥有客户，财务部门迟早会盯上那一堆 AI 订阅。六，决策疲劳与微观管理智能体会造成严重倦怠：自动化八小时杂活不等于多出八小时战略思考，一个人产出一支团队的量，也吸收了原本分散的认知负荷、质检与责任。七，会议会变得令人期待：跟智能体说话比跟人多之后，人会想念彼此，但不是想念每周 60 分钟状态会。结尾：2027 年多半是纠偏——我们花了很多时间搞清 AI 能做什么，接下来要搞清应该做什么，而且大概会以惨痛方式学会。"
+    url: "https://elenaverna.substack.com"
+    link_label: "在线版"
+---
