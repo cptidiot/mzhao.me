@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
-  "headline": "狄更斯收官，王力宏开唱，节后灯会继续",
+  "updated": "2026-12-21",
+  "headline": "胡桃夹子收官，灯会跨年，49ers 周日晚场",
   "days": [
     {
-      "date": "2026-12-19",
-      "title": "王力宏开唱，市集扎堆",
-      "picks": [
-        "wang-leehom-san-jose",
-        "dickens",
-        "winter-walk-union-square"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "title": "狄更斯收官，女篮双赛",
-      "picks": [
-        "dickens",
-        "bay-area-womens-classic",
-        "elf-in-concert-sf"
-      ]
-    },
-    {
       "date": "2026-12-26",
-      "title": "鲨鱼主场，Kwanzaa庆祝",
+      "title": "大红灯笼 4K，黄阿丽收官",
       "picks": [
-        "sharks-vs-golden-knights",
-        "oakland-kwanzaa-umoja",
-        "ali-wong-masonic"
+        "raise-red-lantern-roxie",
+        "ali-wong-masonic",
+        "sharks-vs-golden-knights"
       ]
     },
     {
       "date": "2026-12-27",
-      "title": "勇士主场，愚人巡游",
+      "title": "胡桃夹子与市集齐收官",
       "picks": [
-        "warriors-vs-timberwolves",
-        "parade-of-fools-alameda",
-        "san-jose-nutcracker-new-ballet"
+        "nutcracker-sfballet",
+        "the-outsiders-orpheum",
+        "warriors-vs-timberwolves"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "title": "古筝音乐会，导弹基地开放",
+      "picks": [
+        "youth-guzheng-concert-great-star",
+        "nike-missile-site-open-house",
+        "lightscape"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "title": "49ers 夜场，博物馆免费日",
+      "picks": [
+        "49ers-eagles-jan3",
+        "asian-art-museum-ruth-asawa-day",
+        "omca-first-sunday-jan-3"
       ]
     }
   ],
@@ -51,19 +51,19 @@
       "address": "86 Cañada Rd, Woodside",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "10:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "10:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "10:00"
         },
         {
           "date": "2026-12-27",
+          "start": "10:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "10:00"
         }
       ],
@@ -92,16 +92,6 @@
       "address": "9777 Golf Links Rd",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "16:30",
-          "end": "21:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "16:30",
-          "end": "21:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "16:30",
           "end": "21:00"
@@ -110,10 +100,20 @@
           "date": "2026-12-27",
           "start": "16:30",
           "end": "21:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "16:30",
+          "end": "21:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "16:30",
+          "end": "21:00"
         }
       ],
       "time_note": "16:30–21:00（分时入场 16:30–18:30）",
-      "price": "动态定价，购票页为准（会员 9 折）",
+      "price": "动态定价，购票页为准",
       "free": false,
       "family": true,
       "outdoor": true,
@@ -122,44 +122,10 @@
         "动物园",
         "夜间"
       ],
-      "desc": "Oakland Zoo 第七季夜间灯会，以大型发光装置呈现动物与栖地主题。只能提前在线购票，门票按日期提前 28 天滚动开售且不可退改。",
+      "desc": "Oakland Zoo 第七季夜间灯会，以大型发光装置呈现动物与栖地主题，档期至 1/31。只能提前在线购票，12/26–27 可能已售罄，购票页先查余票。",
       "url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
       "link_type": "event",
       "source": "Oakland Zoo 官网"
-    },
-    {
-      "id": "dickens",
-      "title": "狄更斯圣诞市集 · Cow Palace",
-      "title_en": "The Great Dickens Christmas Fair 2026",
-      "region": "peninsula",
-      "city": "Daly City",
-      "venue": "Cow Palace",
-      "address": "2600 Geneva Ave, Daly City",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "10:00",
-          "end": "18:00"
-        }
-      ],
-      "price": "成人 $50 · 青少年 $30 · 仅在线购票",
-      "free": false,
-      "family": true,
-      "outdoor": false,
-      "tags": [
-        "圣诞市集",
-        "维多利亚",
-        "沉浸式"
-      ],
-      "desc": "第 42 届维多利亚时代圣诞市集，在 Cow Palace 展厅重现煤气灯街道、剧场、酒馆与手作店。12/20 收官；只能在线购票，无现场售票，停车 $20。",
-      "url": "https://dickensfair.com/tickets/",
-      "link_type": "event",
-      "source": "主办方官网 dickensfair.com"
     },
     {
       "id": "lightscape",
@@ -170,19 +136,19 @@
       "venue": "San Francisco Botanical Garden",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "17:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "17:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "17:00"
         },
         {
           "date": "2026-12-27",
+          "start": "17:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "17:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "17:00"
         }
       ],
@@ -212,22 +178,22 @@
       "address": "Sloat Boulevard at the Great Highway, San Francisco, CA 94132",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "17:30",
-          "end": "22:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "17:30",
-          "end": "21:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "17:30",
           "end": "22:00"
         },
         {
           "date": "2026-12-27",
+          "start": "17:30",
+          "end": "21:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "17:30",
+          "end": "22:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "17:30",
           "end": "21:00"
         }
@@ -241,7 +207,7 @@
         "动物园",
         "节日"
       ],
-      "desc": "旧金山动物园夜间灯光秀，彩灯与发光动物造型遍布园区，档期至 1/3。夜间票与白天门票分开，12/19、26 至 22:00，12/20、27 至 21:00。",
+      "desc": "旧金山动物园夜间灯光秀，彩灯与发光动物造型遍布园区，档期至 1/3。夜间票与白天门票分开，周六至 22:00、周日 21:00 关门。",
       "url": "https://www.sfzoo.org/zoolights/",
       "link_type": "event",
       "source": "SF Zoo 官网"
@@ -256,22 +222,22 @@
       "address": "194 S Market St, San Jose",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "12:00",
-          "end": "23:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "12:00",
-          "end": "23:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "12:00",
           "end": "23:00"
         },
         {
           "date": "2026-12-27",
+          "start": "12:00",
+          "end": "23:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "12:00",
+          "end": "23:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "12:00",
           "end": "23:00"
         }
@@ -285,7 +251,7 @@
         "灯光",
         "市集"
       ],
-      "desc": "圣何塞市中心的免费节日公园，有数百棵社区装饰圣诞树、历史动画装置与现场演出，档期至 1/3。12/19、20、26、27 均 12:00–23:00；圣诞老人见面只到 12/24。",
+      "desc": "圣何塞市中心的免费节日公园，有数百棵社区装饰圣诞树、历史动画装置与现场演出，1/3 收官。四个目标日均 12:00–23:00，圣诞老人见面已结束。",
       "url": "https://christmasinthepark.com/events/downtown-park/",
       "link_type": "event",
       "source": "Christmas in the Park 官网"
@@ -300,22 +266,22 @@
       "address": "330 W San Carlos St, San Jose",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "16:30",
-          "end": "22:30"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "16:30",
-          "end": "22:30"
-        },
-        {
           "date": "2026-12-26",
           "start": "16:30",
           "end": "22:30"
         },
         {
           "date": "2026-12-27",
+          "start": "16:30",
+          "end": "22:30"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "16:30",
+          "end": "22:30"
+        },
+        {
+          "date": "2027-01-03",
           "start": "16:30",
           "end": "22:30"
         }
@@ -330,43 +296,10 @@
         "市中心",
         "圣诞"
       ],
-      "desc": "Discovery Meadow 的步行假日灯会，档期至 1/3。12/19、20、26、27 均 16:30–22:30，最晚 22:00 入场。",
+      "desc": "Discovery Meadow 的步行假日灯会，档期至 1/3。四个目标日均 16:30–22:30，最晚 22:00 入场。",
       "url": "https://www.sanjoseholidaylights.com/",
       "link_type": "event",
       "source": "San Jose Holiday Lights 官网"
-    },
-    {
-      "id": "frozen-berkeley",
-      "title": "《冰雪奇缘》音乐剧 · Berkeley Playhouse",
-      "title_en": "Disney's Frozen · Berkeley Playhouse",
-      "region": "east-bay",
-      "city": "Berkeley",
-      "venue": "Julia Morgan Theater",
-      "address": "2640 College Ave, Berkeley",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "13:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "14:00"
-        }
-      ],
-      "time_note": "12/19 13:00、19:00 · 12/20 14:00",
-      "price": "$22.95–$49.95",
-      "free": false,
-      "family": true,
-      "outdoor": false,
-      "tags": [
-        "音乐剧",
-        "冰雪奇缘",
-        "迪士尼"
-      ],
-      "desc": "迪士尼《冰雪奇缘》音乐剧在 Julia Morgan Theater 上演至 12/23，约 2 小时 15 分钟含中场。4 岁以下谢绝入场。",
-      "url": "https://berkeleyplayhouse.org/event/frozen/",
-      "link_type": "event",
-      "source": "Berkeley Playhouse 官网"
     },
     {
       "id": "badm-winter-wonderlab",
@@ -378,22 +311,22 @@
       "address": "557 McReynolds Rd, Sausalito, CA",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "10:00",
           "end": "16:00"
         },
         {
           "date": "2026-12-27",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "10:00",
           "end": "16:00"
         }
@@ -423,22 +356,22 @@
       "address": "1651 Coyote Point Dr, San Mateo, CA 94401",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "09:30",
-          "end": "16:30"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "09:30",
-          "end": "16:30"
-        },
-        {
           "date": "2026-12-26",
           "start": "09:30",
           "end": "16:30"
         },
         {
           "date": "2026-12-27",
+          "start": "09:30",
+          "end": "16:30"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "09:30",
+          "end": "16:30"
+        },
+        {
+          "date": "2027-01-03",
           "start": "09:30",
           "end": "16:30"
         }
@@ -452,7 +385,7 @@
         "博物馆",
         "科学"
       ],
-      "desc": "CuriOdyssey 的互动灯光展，包含在博物馆门票内，档期至 1/24。12/19、20、26、27 均 09:30–16:30，最晚 16:00 入场。",
+      "desc": "CuriOdyssey 的互动灯光展，包含在博物馆门票内，档期至 1/24。四个目标日均 09:30–16:30，最晚 16:00 入场。",
       "url": "https://curiodyssey.org/illuminodyssey10/",
       "link_type": "event",
       "source": "CuriOdyssey"
@@ -467,22 +400,22 @@
       "address": "Paseo de San Antonio, San Jose",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "12:00",
-          "end": "23:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "12:00",
-          "end": "23:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "12:00",
           "end": "23:00"
         },
         {
           "date": "2026-12-27",
+          "start": "12:00",
+          "end": "23:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "12:00",
+          "end": "23:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "12:00",
           "end": "23:00"
         }
@@ -496,7 +429,7 @@
         "摩天轮",
         "市集"
       ],
-      "desc": "圣何塞市中心冬日嘉年华，有游乐设施与现场音乐。12/19、20、26、27 均 12:00–23:00，免费入场，游乐设施另收费。",
+      "desc": "圣何塞市中心冬日嘉年华，有游乐设施与现场音乐，1/3 收官。四个目标日均 12:00–23:00，免费入场，游乐设施另收费。",
       "url": "https://www.winterwonderlandsj.com/",
       "link_type": "event",
       "source": "Winter Wonderland San Jose"
@@ -511,22 +444,22 @@
       "address": "10 Avenue of the Flags, San Rafael, CA 94903",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "17:00",
-          "end": "21:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "17:00",
-          "end": "21:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "17:00",
           "end": "21:00"
         },
         {
           "date": "2026-12-27",
+          "start": "17:00",
+          "end": "21:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "17:00",
+          "end": "21:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "17:00",
           "end": "21:00"
         }
@@ -540,7 +473,7 @@
         "圣诞",
         "漫步"
       ],
-      "desc": "Marin Center Fairgrounds 的免费假日灯光秀与手作活动，11/27–1/3 每晚 17:00–21:00，风雨无阻。12/19 有电影放映，12/26 有两场电影。",
+      "desc": "Marin Center Fairgrounds 的免费假日灯光秀与手作活动，11/27–1/3 每晚 17:00–21:00，风雨无阻。12/26 另有 17:30 与 19:00 两场电影。",
       "url": "https://www.marinmommies.com/lights-crafts-and-movie-nights-holiday-fun-returns-marin-fairgrounds",
       "link_type": "listing",
       "source": "Marin Mommies（专题页）"
@@ -555,14 +488,6 @@
       "address": "301 Van Ness Ave",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "14:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "14:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "14:00"
         },
@@ -571,7 +496,7 @@
           "start": "11:00"
         }
       ],
-      "time_note": "12/19、20、26 均 14:00/19:00 · 12/27 11:00/16:00",
+      "time_note": "12/26 14:00 与 19:00 · 12/27 11:00 感官友好场与 16:00 收官场",
       "price": "票价待确认",
       "free": false,
       "family": true,
@@ -595,22 +520,22 @@
       "address": "PIER 39, Embarcadero at Beach St, San Francisco",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "17:00",
-          "end": "21:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "17:00",
-          "end": "21:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "17:00",
           "end": "21:00"
         },
         {
           "date": "2026-12-27",
+          "start": "17:00",
+          "end": "21:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "17:00",
+          "end": "21:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "17:00",
           "end": "21:00"
         }
@@ -624,45 +549,11 @@
         "渔人码头",
         "圣诞"
       ],
-      "desc": "PIER 39 入口广场的假日降雪，12/4–1/10 每晚 17:00–21:00 每小时一场。12/19、20、26、27 均有，官网未列门票或购票要求。",
+      "desc": "PIER 39 入口广场的假日降雪，12/4–1/10 每晚 17:00–21:00 每小时一场。官网未列门票或购票要求，时间可能变动。",
       "url": "https://www.pier39.com/snow/",
       "link_type": "event",
       "source": "PIER 39 官网",
       "time_note": "17:00–21:00 每小时降雪"
-    },
-    {
-      "id": "nutcracker-sweets-fort-mason",
-      "title": "胡桃夹子甜点·儿童版芭蕾",
-      "title_en": "Mark Foehringer's Nutcracker Sweets",
-      "region": "sf",
-      "city": "San Francisco",
-      "venue": "Cowell Theater, Fort Mason Center",
-      "address": "2 Marina Blvd, San Francisco",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "11:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "11:00"
-        }
-      ],
-      "time_note": "12/19、20 均有 11:00、13:30、16:00 三场",
-      "price": "$23.50–$65.50",
-      "free": false,
-      "family": true,
-      "outdoor": false,
-      "tags": [
-        "芭蕾",
-        "胡桃夹子",
-        "儿童剧",
-        "现场乐团"
-      ],
-      "desc": "为低龄儿童改编的 50 分钟《胡桃夹子》，九人室内乐团现场演奏，无中场休息。12/20 为末日，抱婴也需购票。",
-      "url": "https://mfdpsf.org/nutcracker-sweets/",
-      "link_type": "event",
-      "source": "Mark Foehringer Dance Project 官网"
     },
     {
       "id": "fairy-winterland",
@@ -673,16 +564,6 @@
       "venue": "Children's Fairyland",
       "address": "699 Bellevue Ave, Oakland",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "12:00",
-          "end": "19:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "12:00",
-          "end": "19:00"
-        },
         {
           "date": "2026-12-26",
           "start": "12:00",
@@ -703,186 +584,10 @@
         "游乐园",
         "圣诞"
       ],
-      "desc": "Children’s Fairyland 的冬日活动，有演出、木偶剧、Black Santa 见面及免费热可可与 cider。12/19–20、26–27 均 12:00–19:00，12/19 为会员免费日。",
+      "desc": "Children’s Fairyland 的冬日活动，有演出、木偶剧、Black Santa 见面及免费热可可与 cider。12/26–27 均 12:00–19:00，12/27 收官。",
       "url": "https://fairyland.org/winter-fun/",
       "link_type": "event",
       "source": "Children's Fairyland 官网"
-    },
-    {
-      "id": "santana-row-snow",
-      "title": "Santana Row 人造雪夜",
-      "title_en": "Snow Showers @ Santana Row",
-      "region": "south-bay",
-      "city": "San Jose",
-      "venue": "Santana Row",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "18:00",
-          "end": "20:00"
-        },
-        {
-          "date": "2026-12-26",
-          "start": "18:00",
-          "end": "20:00"
-        }
-      ],
-      "price": "免费",
-      "free": true,
-      "family": true,
-      "outdoor": true,
-      "tags": [
-        "人造雪",
-        "节日"
-      ],
-      "desc": "Santana Row 的 Park Valencia 与 Maggiano’s 前降下人造雪并播放节日音乐，每 30 分钟一场。12/19、26 均 18:00–20:00，官网未列门票。",
-      "url": "https://santanarow.com/event/snow-showers/",
-      "link_type": "event",
-      "source": "Santana Row 官网"
-    },
-    {
-      "id": "coyote-hills-mandarin-photo-walk",
-      "title": "普通话双语观鸟摄影漫步·Coyote Hills",
-      "title_en": "Mandarin Bilingual Field Trip: Coyote Hills Photo Walk",
-      "region": "east-bay",
-      "city": "Fremont",
-      "venue": "Coyote Hills Regional Park Visitor Center",
-      "address": "8000 Patterson Ranch Rd, Fremont, CA 94555",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "15:00",
-          "end": "17:00"
-        }
-      ],
-      "price": "票价待确认（需报名；停车 $5/车）",
-      "free": false,
-      "family": false,
-      "outdoor": true,
-      "tags": [
-        "观鸟",
-        "摄影",
-        "双语"
-      ],
-      "desc": "Santa Clara Valley Bird Alliance 的观鸟摄影漫步，在傍晚黄金光线时段绕沼泽与草地走约 1 英里平坦步道，领队分享摄影技巧，现场可借双筒望远镜。英语为主、普通话为辅，须提前报名，停车 $5/车。",
-      "url": "https://bayareahuman.org/e/evt-781e0649",
-      "link_type": "event",
-      "source": "湾区人文 bayareahuman.org"
-    },
-    {
-      "id": "wang-leehom-san-jose",
-      "title": "王力宏《最好的地方》巡演圣何塞站",
-      "title_en": "Wang Leehom The Best Place II World Tour",
-      "region": "south-bay",
-      "city": "San Jose",
-      "venue": "SAP Center at San Jose",
-      "address": "525 West Santa Clara Street, San Jose, CA 95113",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "20:00"
-        }
-      ],
-      "price": "票价待确认",
-      "free": false,
-      "family": false,
-      "outdoor": false,
-      "tags": [
-        "演唱会",
-        "华语流行",
-        "巡演"
-      ],
-      "desc": "王力宏《最好的地方 II》世界巡演在 SAP Center at San Jose 演出。12/19 20:00 开场，官方票面价以 Ticketmaster 售票页为准。",
-      "url": "https://www.ticketmaster.com/wang-leehom-tickets/artist/2001978",
-      "link_type": "listing",
-      "source": "Ticketmaster"
-    },
-    {
-      "id": "cal-bears-vs-southern",
-      "title": "Cal 男篮主场对 Southern",
-      "title_en": "California Golden Bears Men's Basketball vs. Southern Jaguars",
-      "region": "east-bay",
-      "city": "Berkeley",
-      "venue": "Haas Pavilion",
-      "address": "14 Frank Schlessinger Way, Berkeley, CA",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "start": "12:00"
-        }
-      ],
-      "price": "票价待确认",
-      "free": false,
-      "family": false,
-      "outdoor": false,
-      "tags": [
-        "大学篮球",
-        "NCAA"
-      ],
-      "desc": "Cal 男篮在 Haas Pavilion 主场迎战 Southern。12/20 12:00 开赛，票价以官方售票渠道为准。",
-      "url": "https://www.ticketmaster.com/california-golden-bears-mens-basketball-tickets/artist/848134",
-      "link_type": "listing",
-      "source": "Ticketmaster"
-    },
-    {
-      "id": "bay-area-womens-classic",
-      "title": "湾区女子篮球经典赛双赛",
-      "title_en": "Invisalign Bay Area Women's Classic",
-      "region": "sf",
-      "city": "San Francisco",
-      "venue": "Chase Center",
-      "address": "1 Warriors Way, San Francisco, CA 94158",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "start": "15:00"
-        }
-      ],
-      "price": "票价待确认",
-      "free": false,
-      "family": false,
-      "outdoor": false,
-      "tags": [
-        "大学篮球",
-        "女篮",
-        "双赛"
-      ],
-      "desc": "Chase Center 的大学女篮双赛，包括 Cal 对 Nebraska 与 Stanford 对 Ohio State。12/20 15:00 开始，官方票价以 Ticketmaster 售票页为准。",
-      "url": "https://www.ticketmaster.com/bay-area-womens-classic-tickets/artist/4070663",
-      "link_type": "listing",
-      "source": "Ticketmaster"
-    },
-    {
-      "id": "elf-in-concert-sf",
-      "title": "《精灵总动员》电影交响音乐会",
-      "title_en": "Elf in Concert with San Francisco Symphony",
-      "region": "sf",
-      "city": "San Francisco",
-      "venue": "Davies Symphony Hall",
-      "address": "201 Van Ness Ave, San Francisco, CA 94102",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "14:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "14:00"
-        }
-      ],
-      "price": "票价待确认",
-      "free": false,
-      "family": false,
-      "outdoor": false,
-      "tags": [
-        "交响乐",
-        "电影",
-        "节日"
-      ],
-      "desc": "大银幕放映节日喜剧《精灵总动员》，旧金山交响乐团现场演奏 John Debney 的配乐。12/19、20 均 14:00，官方票价以售票页为准。",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Elf",
-      "link_type": "event",
-      "source": "SF Symphony 官网"
     },
     {
       "id": "tech-polar-play-days",
@@ -894,22 +599,22 @@
       "address": "201 S. Market St., San Jose, CA 95113",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "10:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "11:00",
-          "end": "17:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "10:00",
           "end": "17:00"
         },
         {
           "date": "2026-12-27",
+          "start": "11:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "11:00",
           "end": "17:00"
         }
@@ -923,7 +628,7 @@
         "博物馆",
         "冬季"
       ],
-      "desc": "The Tech Interactive 的冬季科学主题季，有 DIY 饼干模具、室内袜子滑冰场及含在门票内的 IMAX 纪录片。雪景球工坊为 12/19、20、26，12/27 无此工坊。",
+      "desc": "The Tech Interactive 的冬季科学主题季，有 DIY 饼干模具、室内袜子滑冰场及含在门票内的 IMAX 纪录片，至 1/3。雪景球工坊只有 12/26，1/3 公众 11:00 入场。",
       "url": "https://www.thetech.org/polar",
       "link_type": "event",
       "source": "Tech Interactive 官网"
@@ -938,23 +643,15 @@
       "address": "345 S 1st St, San Jose, CA 95113",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "14:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "14:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "14:00"
         },
         {
           "date": "2026-12-27",
-          "start": "14:00"
+          "start": "11:00"
         }
       ],
-      "time_note": "正剧 14:00；12/19、26 另有 19:00；12/20、27 11:00 另有幼儿版",
+      "time_note": "12/26 14:00 与 19:00 · 12/27 11:00 幼儿版与 14:00 收官场",
       "price": "$35 起（含费）",
       "free": false,
       "family": true,
@@ -968,70 +665,6 @@
       "url": "https://newballet.com/nutcracker",
       "link_type": "event",
       "source": "New Ballet 官网（Team San Jose 场馆）"
-    },
-    {
-      "id": "peninsula-ballet-nutcracker",
-      "title": "半岛芭蕾《胡桃夹子》·圣马特奥",
-      "title_en": "Peninsula Ballet Arts: The Nutcracker",
-      "region": "peninsula",
-      "city": "San Mateo",
-      "venue": "San Mateo Performing Arts Center",
-      "address": "600 N Delaware St, San Mateo, CA",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "14:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "14:00"
-        }
-      ],
-      "price": "$26–65",
-      "free": false,
-      "family": true,
-      "outdoor": false,
-      "tags": [
-        "芭蕾",
-        "节日"
-      ],
-      "desc": "Peninsula Ballet Arts 的全长《胡桃夹子》，含 Masterworks Chorale、大厅颂歌与女性 Fräulein Drosselmeyer。12/19、20 均 14:00，约 2 小时 15 分钟含中场。",
-      "url": "https://peninsulaballetarts.org/nutcracker-2026/",
-      "link_type": "event",
-      "source": "Peninsula Ballet Arts 官网"
-    },
-    {
-      "id": "hip-hop-nutcracker-redwood-city",
-      "title": "湾区嘻哈《胡桃夹子》十周年",
-      "title_en": "Bay Area Hip-Hop Nutcracker",
-      "region": "peninsula",
-      "city": "Redwood City",
-      "venue": "Fox Theatre",
-      "address": "2221 Broadway Street, Redwood City, CA",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "14:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "14:00"
-        }
-      ],
-      "time_note": "12/19 14:00/19:00 · 12/20 14:00",
-      "price": "票价待确认",
-      "free": false,
-      "family": false,
-      "outdoor": false,
-      "tags": [
-        "嘻哈",
-        "舞蹈",
-        "节日"
-      ],
-      "desc": "30 多位湾区舞者以嘻哈舞蹈重新演绎柴可夫斯基经典，迎来十周年。12/19 有 14:00 与 19:00 两场，12/20 为 14:00。",
-      "url": "https://sacculturalhub.com/hub_event/bay-area-hip-hop-nutcracker-returns-for-its-10th-anniversary/",
-      "link_type": "event",
-      "source": "Sac Cultural Hub"
     },
     {
       "id": "sharks-vs-golden-knights",
@@ -1127,19 +760,10 @@
       "address": "1111 California St, San Francisco, CA 94108",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "16:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "19:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "19:00"
         }
       ],
-      "time_note": "12/19 16:00 与 19:00 两场；12/20、12/26 19:00",
       "price": "票价待确认",
       "free": false,
       "family": false,
@@ -1147,79 +771,10 @@
       "tags": [
         "单口喜剧"
       ],
-      "desc": "Ali Wong 在 The Masonic 连演多场单口喜剧，12/19 有下午与晚间两场。Ticketmaster 公开页未显示票面价，选场次时按座位复核。",
+      "desc": "Ali Wong 在 The Masonic 的单口喜剧专场，12/26 19:00 为旧金山档期最后一场。Ticketmaster 公开页未显示票面价，选座时按座位复核。",
       "url": "https://www.ticketmaster.com/AliWong-tickets/artist/1458779",
       "link_type": "listing",
       "source": "Ticketmaster"
-    },
-    {
-      "id": "reindeer-games-sf",
-      "title": "驯鹿游戏儿童剧",
-      "title_en": "Reindeer Games",
-      "region": "sf",
-      "city": "San Francisco",
-      "venue": "Children's Creativity Museum",
-      "address": "221 4th Street, San Francisco, CA 94103",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "11:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "11:00"
-        },
-        {
-          "date": "2026-12-26",
-          "start": "11:00"
-        },
-        {
-          "date": "2026-12-27",
-          "start": "11:00"
-        }
-      ],
-      "time_note": "每日 11:00 与 14:00 两场，约 90 分钟",
-      "price": "$33.85–65.87",
-      "free": false,
-      "family": true,
-      "outdoor": false,
-      "tags": [
-        "儿童剧",
-        "节日演出"
-      ],
-      "desc": "全年龄节日儿童剧，在 Yerba Buena Gardens 的儿童创意博物馆演出，无中场休息。开放式座位，建议提前 30 分钟到场。",
-      "url": "https://www.eventbrite.com/e/reindeer-games-tickets-2002239566442",
-      "link_type": "event",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "oakland-kwanzaa-umoja",
-      "title": "奥克兰 Kwanzaa 社区庆祝",
-      "title_en": "Oakland Kwanzaa Gathering 2026: A Kwanzaa Community Celebration - Umoja",
-      "region": "east-bay",
-      "city": "Oakland",
-      "venue": "African American Museum and Library at Oakland",
-      "address": "659 14th St, Oakland, CA 94612",
-      "sessions": [
-        {
-          "date": "2026-12-26",
-          "start": "14:00",
-          "end": "16:00"
-        }
-      ],
-      "price": "免费，需登记",
-      "free": true,
-      "family": false,
-      "outdoor": false,
-      "tags": [
-        "Kwanzaa",
-        "社区庆祝",
-        "博物馆"
-      ],
-      "desc": "以 Umoja（团结）为主题的跨代 Kwanzaa 社区庆祝，在奥克兰非裔美国人博物馆与图书馆举行。门票为 0 美元，需提前登记。",
-      "url": "https://www.eventbrite.com/e/oakland-kwanzaa-gathering-2026-a-kwanzaa-community-celebration-umoja-tickets-2005208824573",
-      "link_type": "event",
-      "source": "Eventbrite"
     },
     {
       "id": "winter-walk-union-square",
@@ -1230,16 +785,6 @@
       "venue": "Maiden Lane and Grant Avenue, Union Square",
       "address": "Maiden Lane between Stockton and Kearny Streets, San Francisco",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "11:00",
-          "end": "20:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "11:00",
-          "end": "20:00"
-        },
         {
           "date": "2026-12-26",
           "start": "11:00",
@@ -1260,7 +805,7 @@
         "联合广场",
         "现场表演"
       ],
-      "desc": "Maiden Lane 与 Grant Avenue 的欧洲风假日市集，有轮换本地摊商、每日表演、热饮与圣诞老人到访。活动街段封车，官方建议搭 BART、Muni Metro 或缆车前往。",
+      "desc": "Maiden Lane 与 Grant Avenue 的欧洲风假日市集，有轮换本地摊商、表演与热饮，12/27 收官。活动街段封车，官方建议搭 BART、Muni Metro 或缆车前往。",
       "url": "https://visitunionsquaresf.com/winter-walk",
       "link_type": "event",
       "source": "SF Travel；Visit Union Square 官网"
@@ -1275,12 +820,12 @@
       "address": "50 Hagiwara Tea Garden Drive, San Francisco, CA 94118",
       "sessions": [
         {
-          "date": "2026-12-19",
+          "date": "2026-12-26",
           "start": "09:30",
           "end": "17:15"
         },
         {
-          "date": "2026-12-26",
+          "date": "2027-01-02",
           "start": "09:30",
           "end": "17:15"
         }
@@ -1300,35 +845,6 @@
       "source": "Fine Arts Museums of San Francisco 官网"
     },
     {
-      "id": "omca-spotlight-sundays-japanese-arts",
-      "title": "OMCA 日本传统表演艺术专场",
-      "title_en": "Spotlight Sundays: The Enduring Spirit of Japanese Performing Arts",
-      "region": "east-bay",
-      "city": "Oakland",
-      "venue": "James Moore Theater, Oakland Museum of California",
-      "address": "1000 Oak St, Oakland, CA 94607",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "start": "13:00",
-          "end": "15:15"
-        }
-      ],
-      "price": "$10 全包票",
-      "free": false,
-      "family": false,
-      "outdoor": false,
-      "tags": [
-        "博物馆",
-        "日本艺术",
-        "讲座表演"
-      ],
-      "desc": "Shirley Kazuyo Muramoto 与 Brian Mitsuhiro Wong 通过表演、影片、座谈和藏品，讲述二战拘禁期间延续的日本传统表演艺术。15:15 至 15:45 另有会后交流。",
-      "url": "https://museumca.org/event/spotlight-sundays-the-enduring-spirit-of-japanese-performing-arts/",
-      "link_type": "event",
-      "source": "Oakland Museum of California 官网"
-    },
-    {
       "id": "chabot-winterfest-frosty-science",
       "title": "冬季科学嘉年华：冰霜科学·Chabot",
       "title_en": "WinterFest: Frosty Science",
@@ -1338,22 +854,22 @@
       "address": "10000 Skyline Blvd, Oakland, CA 94619",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "10:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "10:00",
-          "end": "17:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "10:00",
           "end": "17:00"
         },
         {
           "date": "2026-12-27",
+          "start": "10:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-03",
           "start": "10:00",
           "end": "17:00"
         }
@@ -1367,7 +883,7 @@
         "博物馆",
         "冬季"
       ],
-      "desc": "Chabot 太空与科学中心的冬季科学节，12/16–2027/01/03（12/24–25 闭馆）：穿袜子滑冰、泡泡降雪与冰雪科学演示，12/19 起另有工作坊。活动含在门票内，姜饼火星车工作坊需另购票、名额有限。",
+      "desc": "Chabot 太空与科学中心的冬季科学节，12/16–1/3（1/1 闭馆）：穿袜子滑冰、泡泡降雪与冰雪科学演示。活动含在门票内，姜饼火星车工作坊需另购票、名额有限。",
       "url": "https://bayareahuman.org/e/evt-eefe8829",
       "link_type": "event",
       "source": "湾区人文 bayareahuman.org"
@@ -1400,62 +916,6 @@
       "url": "https://events.humanitix.com/2026-parade-of-fools",
       "link_type": "event",
       "source": "Humanitix"
-    },
-    {
-      "id": "love-actually-in-concert-sj",
-      "title": "《真爱至上》现场乐团放映音乐会",
-      "title_en": "Love Actually In Concert",
-      "region": "south-bay",
-      "city": "San Jose",
-      "venue": "Center for the Performing Arts",
-      "address": "255 Almaden Boulevard, San Jose, CA 95113",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "19:00"
-        }
-      ],
-      "price": "$49 起（含费用）",
-      "free": false,
-      "family": false,
-      "outdoor": false,
-      "tags": [
-        "电影音乐会",
-        "乐团",
-        "假日电影"
-      ],
-      "desc": "大银幕完整放映《真爱至上》，由现场乐团同步演奏配乐。官网列常规票 $49 起且含费用，选座时应复核余票与最终价格。",
-      "url": "https://broadwaysanjose.com/shows/love-actually-in-concert/",
-      "link_type": "event",
-      "source": "Broadway San Jose 官网"
-    },
-    {
-      "id": "sunami-holiday-in-the-bay",
-      "title": "Sunami 圣何塞假日演唱会",
-      "title_en": "Sunami — Holiday in the Bay",
-      "region": "south-bay",
-      "city": "San Jose",
-      "venue": "San Jose Civic",
-      "address": "135 West San Carlos Street, San Jose, CA 95113",
-      "sessions": [
-        {
-          "date": "2026-12-26",
-          "start": "18:30"
-        }
-      ],
-      "price": "票价待确认",
-      "free": false,
-      "family": false,
-      "outdoor": false,
-      "tags": [
-        "演唱会",
-        "硬核",
-        "圣何塞"
-      ],
-      "desc": "Sunami 在 San Jose Civic 举行的 Holiday in the Bay 演出，为 12/26 南湾晚间音乐场次。sanjose.org 详情页未列票价，购票时以官方售票渠道为准。",
-      "url": "https://www.sanjose.org/events/sunami-holiday-bay",
-      "link_type": "event",
-      "source": "sanjose.org"
     },
     {
       "id": "hiller-open-cockpit-day",
@@ -1496,14 +956,6 @@
       "address": "1305 Middlefield Rd, Palo Alto, CA 94301",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "14:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "13:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "14:00"
         },
@@ -1512,7 +964,7 @@
           "start": "13:00"
         }
       ],
-      "time_note": "12/19、12/26 为 14:00 与 19:30；12/20、12/27 为 13:00 与 18:00",
+      "time_note": "12/26 14:00 与 19:30 · 12/27 13:00 与 18:00 收官",
       "price": "票价待确认",
       "free": false,
       "family": false,
@@ -1537,14 +989,6 @@
       "address": "23570 Arnold Dr, Sonoma, CA 95476",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "13:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "13:00"
-        },
-        {
           "date": "2026-12-26",
           "start": "13:00"
         },
@@ -1553,7 +997,7 @@
           "start": "13:00"
         }
       ],
-      "time_note": "四个目标日均为 13:00、16:00 与 19:00 三场",
+      "time_note": "12/26、27 均 13:00、16:00 与 19:00 三场",
       "price": "约 $40–65；学生、长者与儿童另有票价",
       "free": false,
       "family": true,
@@ -1563,120 +1007,656 @@
         "全年龄",
         "Sonoma"
       ],
-      "desc": "全年龄、无动物参与的 New Moon Circus 演出，约 90 分钟并含 15 分钟中场休息。四个目标日各有三场，票价约 $40 至 $65，另有学生、长者与儿童票。",
+      "desc": "全年龄、无动物参与的 New Moon Circus 演出，约 90 分钟并含 15 分钟中场休息，12/27 收官。票价约 $40 至 $65，另有学生、长者与儿童票。",
       "url": "https://cornerstonesonoma.com/event/new-moon-circus/",
       "link_type": "event",
       "source": "Cornerstone Sonoma 官网"
     },
     {
-      "id": "san-rafael-lighted-boat-parade",
-      "title": "San Rafael 运河灯船巡游",
-      "title_en": "San Rafael Lighted Boat Parade",
-      "region": "north-bay",
-      "city": "San Rafael",
-      "venue": "San Rafael Canal",
-      "address": "San Rafael Canal, San Rafael, CA 94901",
+      "id": "49ers-eagles-jan3",
+      "title": "49ers 主场迎战费城老鹰",
+      "title_en": "San Francisco 49ers vs. Philadelphia Eagles",
+      "region": "south-bay",
+      "city": "Santa Clara",
+      "venue": "Levi's Stadium",
+      "address": "4900 Marie P DeBartolo Way",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "18:00",
-          "end": "19:30"
+          "date": "2027-01-03",
+          "start": "17:20"
         }
       ],
-      "price": "免费观看",
+      "price": "二手票约 $239 起，价格浮动",
+      "free": false,
+      "family": false,
+      "outdoor": true,
+      "tags": [
+        "体育",
+        "橄榄球",
+        "NFL"
+      ],
+      "desc": "NFL 第17周周日晚场，49ers 在主场对阵老鹰，附 Kyle Juszczyk 摇头娃娃主题。建议乘 VTA 轻轨前往并预留安检时间。",
+      "url": "https://www.ticketmaster.com/san-francisco-49ers-tickets/artist/806015",
+      "link_type": "listing",
+      "source": "Ticketmaster"
+    },
+    {
+      "id": "lord-huron-fox-jan3",
+      "title": "Lord Huron 奥克兰 Fox 专场",
+      "title_en": "An Evening with Lord Huron",
+      "region": "east-bay",
+      "city": "Oakland",
+      "venue": "Fox Theater - Oakland",
+      "address": "1807 Telegraph Ave",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "start": "20:00"
+        }
+      ],
+      "price": "二手票约 $144 起，价格浮动",
+      "free": false,
+      "family": false,
+      "outdoor": false,
+      "tags": [
+        "音乐",
+        "独立民谣",
+        "演唱会"
+      ],
+      "desc": "Lord Huron 无开场嘉宾的剧场专场，舞台打造成乐队虚构的 Broken Bottle 酒吧。19th St BART 站步行可达。",
+      "url": "https://www.ticketmaster.com/artist/1486841",
+      "link_type": "listing",
+      "source": "Ticketmaster"
+    },
+    {
+      "id": "dj-quik-yoshis",
+      "title": "DJ Quik 带乐队连演四场",
+      "title_en": "DJ Quik With Band",
+      "region": "east-bay",
+      "city": "Oakland",
+      "venue": "Yoshi's",
+      "address": "510 Embarcadero West",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "19:30"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "19:00"
+        }
+      ],
+      "time_note": "12/26 19:30、21:30 两场；12/27 19:00、21:00 两场",
+      "price": "$108-$161",
+      "free": false,
+      "family": false,
+      "outdoor": false,
+      "tags": [
+        "音乐",
+        "嘻哈",
+        "现场乐队"
+      ],
+      "desc": "康普顿说唱制作人 DJ Quik 带完整乐队在爵士俱乐部 Yoshi's 小场连演。Jack London Square 附近可先订晚餐。",
+      "url": "https://yoshis.rockhousepartners.com/events/category/series/dj-quik-with-band-dec-2026/yoshis/",
+      "link_type": "event",
+      "source": "DoTheBay"
+    },
+    {
+      "id": "disney-dreams-livermore",
+      "title": "迪士尼歌曲管弦乐下午场",
+      "title_en": "Dreams & Magic - Pacific Chamber Orchestra",
+      "region": "east-bay",
+      "city": "Livermore",
+      "venue": "Bankhead Theater",
+      "address": "2400 First St",
+      "sessions": [
+        {
+          "date": "2026-12-27",
+          "start": "15:00"
+        }
+      ],
+      "price": "$25-$85",
+      "free": false,
+      "family": true,
+      "outdoor": false,
+      "tags": [
+        "音乐",
+        "管弦乐",
+        "迪士尼"
+      ],
+      "desc": "太平洋室内乐团与合唱团演《阿拉丁》《美女与野兽》《小美人鱼》等迪士尼歌曲。下午场适合带孩子，市中心好停车。",
+      "url": "https://pacificchamberorchestra.org/dreams-and-magic/",
+      "link_type": "event",
+      "source": "510 Families"
+    },
+    {
+      "id": "uss-hornet-skating",
+      "title": "航母甲板上滑冰",
+      "title_en": "Skating on the Bay",
+      "region": "east-bay",
+      "city": "Alameda",
+      "venue": "USS Hornet Sea, Air & Space Museum",
+      "address": "707 W. Hornet Ave., Pier 3",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "11:00",
+          "end": "20:00"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "11:00",
+          "end": "20:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "11:00",
+          "end": "20:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "11:00",
+          "end": "20:00"
+        }
+      ],
+      "time_note": "11:00 起整点开场，每场45分钟，末场19:00",
+      "price": "13岁以上 $18，5-12岁 $14，含冰鞋",
+      "free": false,
+      "family": true,
+      "outdoor": true,
+      "tags": [
+        "滑冰",
+        "航母",
+        "冬季"
+      ],
+      "desc": "在大黄蜂号航母飞行甲板的合成冰场滑冰，望得见旧金山天际线。仅楼梯可达甲板，门票不含博物馆参观。",
+      "url": "https://www.skatingonthebay.com/",
+      "link_type": "event",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "kiwanis-resolution-run",
+      "title": "Shoreline 新年决心跑 5K/10K",
+      "title_en": "Kiwanis Resolution Run",
+      "region": "south-bay",
+      "city": "Mountain View",
+      "venue": "Shoreline Park",
+      "address": "2955 N. Shoreline Blvd",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "10:00"
+        }
+      ],
+      "time_note": "10K 10:00，5K 10:15，儿童1K约11:15",
+      "price": "5K/10K $60，儿童1K $15",
+      "free": false,
+      "family": true,
+      "outdoor": true,
+      "tags": [
+        "跑步",
+        "体育",
+        "新年"
+      ],
+      "desc": "海湾平坦步道上的计时 5K 与 10K，另有儿童 1K，赛后有小吃与颁奖。停车免费，公园内不能带狗。",
+      "url": "https://letsraw.com/race/kiwanis-resolution-run-mountain-view-california-united-states-6d",
+      "link_type": "event",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "christmas-tree-lane-palo-alto",
+      "title": "帕洛阿尔托圣诞树巷第八十六年",
+      "title_en": "Christmas Tree Lane",
+      "region": "peninsula",
+      "city": "Palo Alto",
+      "venue": "Fulton Street (1700-1800 blocks)",
+      "address": "1705 Fulton St",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "17:00",
+          "end": "23:00"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "17:00",
+          "end": "23:00"
+        }
+      ],
+      "price": "免费",
       "free": true,
       "family": false,
       "outdoor": true,
       "tags": [
-        "灯船",
-        "运河",
-        "假日传统"
+        "灯光",
+        "社区传统",
+        "散步"
       ],
-      "desc": "始于 1966 年的 Marin 假日传统，装饰灯饰的船只沿 San Rafael Canal 巡游，风雨无阻。市政府页列 18:00 至 19:30，建议提早到运河边选观看位置并注意保暖。",
-      "url": "https://sanrafael.gov/event/san-rafael-lighted-boat-parade/",
+      "desc": "Fulton Street 邻居自1940年传承的两个街区圣诞树与灯饰，亮至12/31。开车请只开示宽灯慢行，步行注意来车。",
+      "url": "https://upnextlocal.com/events/christmas-tree-lane-palo-alto-2026-12-12",
       "link_type": "event",
-      "source": "Marin Mommies；San Rafael 市政府"
+      "source": "Visit Silicon Valley"
     },
     {
-      "id": "tulipland-holiday-market",
-      "title": "Tulipland 节日市集·伯克利",
-      "title_en": "Tulipland Holiday Market",
-      "region": "east-bay",
-      "city": "Berkeley",
-      "venue": "Tulipland",
-      "address": "2362 Bancroft Way, Berkeley, CA 94704",
+      "id": "the-outsiders-orpheum",
+      "title": "百老汇音乐剧《局外人》收官周末",
+      "title_en": "The Outsiders (Touring)",
+      "region": "sf",
+      "city": "San Francisco",
+      "venue": "Orpheum Theatre",
+      "address": "1192 Market St",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "11:00",
-          "end": "17:00"
+          "date": "2026-12-26",
+          "start": "13:00"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "13:00"
         }
       ],
-      "price": "免费入场",
-      "free": true,
+      "time_note": "12/26 13:00、19:30；12/27 13:00、18:30",
+      "price": "票价待确认",
+      "free": false,
       "family": false,
       "outdoor": false,
       "tags": [
-        "节日市集",
-        "古着",
-        "手作"
+        "戏剧",
+        "音乐剧",
+        "百老汇"
       ],
-      "desc": "伯克利的单日节日市集，50 多个摊位卖精选古着、手作小物与首饰，适合节前挑礼物。免费入场，地点在 Bancroft Way，近 UC Berkeley 校园。",
-      "url": "https://bayareahuman.org/e/evt-3d1cd9ce",
+      "desc": "改编自经典小说的巡演音乐剧在 Orpheum 演至12/27，四个场次可选。Civic Center BART 站出站即到。",
+      "url": "https://www.ticketmaster.com/orpheum-theatre-tickets-san-francisco/venue/229397",
+      "link_type": "listing",
+      "source": "SF Station"
+    },
+    {
+      "id": "circus-bella-bravura",
+      "title": "Circus Bella 大帐篷马戏 Bravura",
+      "title_en": "Bravura by Circus Bella",
+      "region": "sf",
+      "city": "San Francisco",
+      "venue": "The Crossing at East Cut",
+      "address": "211 Beale St, San Francisco, CA 94105",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "13:00"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "13:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "13:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "13:00"
+        }
+      ],
+      "price": "$55–$80",
+      "free": false,
+      "family": true,
+      "outdoor": false,
+      "tags": [
+        "马戏",
+        "现场乐队",
+        "杂技"
+      ],
+      "desc": "暖气大帐篷里的圆场马戏，空中飞人、杂耍与小丑配现场乐队，约90分钟加中场休息。四个目标日各有13:00与16:00两场，1月3日闭幕。",
+      "url": "https://www.broadwayworld.com/san-francisco/regional/Bravura-by-Circus-Bella-4408263",
+      "link_type": "event",
+      "source": "Circus Bella / BroadwayWorld",
+      "time_note": "四个目标日各有 13:00 与 16:00 两场"
+    },
+    {
+      "city": "Berkeley",
+      "desc": "唱作人 Vienna Teng 在 Freight & Salvage 演出，12月27日18:00开门、19:00开演。官网票价为普通票49或54美元、优选票64或69美元，均含费用。",
+      "family": false,
+      "free": false,
+      "id": "vienna-teng-freight-berkeley",
+      "link_type": "listing",
+      "outdoor": false,
+      "price": "普通票 $49/$54，优选票 $64/$69（含费用）",
+      "region": "east-bay",
+      "sessions": [
+        {
+          "date": "2026-12-27",
+          "start": "19:00"
+        }
+      ],
+      "source": "Freight & Salvage",
+      "tags": [
+        "唱作人",
+        "现场音乐"
+      ],
+      "title": "Vienna Teng 演唱会 · Berkeley",
+      "title_en": "Vienna Teng",
+      "url": "https://thefreight.org/shows/",
+      "venue": "Freight & Salvage"
+    },
+    {
+      "address": "50 Mark West Springs Road, Santa Rosa, CA 95403",
+      "city": "Santa Rosa",
+      "desc": "Luther Burbank Center 第五届冬季灯光艺术步道，2026年11月19日至2027年1月18日每日黄昏至21:30开放。雕塑花园内自助参观灯光装置、隧道设计和节日场景，免费向公众开放。",
+      "family": false,
+      "free": true,
+      "id": "northern-lights-lbc-santa-rosa",
+      "link_type": "event",
+      "outdoor": true,
+      "price": "免费",
+      "region": "north-bay",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": null
+        },
+        {
+          "date": "2026-12-27",
+          "start": null
+        },
+        {
+          "date": "2027-01-02",
+          "start": null
+        },
+        {
+          "date": "2027-01-03",
+          "start": null
+        }
+      ],
+      "source": "Luther Burbank Center Santa Rosa",
+      "tags": [
+        "灯展",
+        "雕塑花园",
+        "艺术"
+      ],
+      "time_note": "每日黄昏至21:30",
+      "title": "Northern Lights 冬季灯光艺术步道",
+      "title_en": "Northern Lights Winter Lights Art Walk",
+      "url": "https://lutherburbankcenter.org/northernlights/",
+      "venue": "Luther Burbank Center for the Arts Sculpture Garden"
+    },
+    {
+      "id": "winchester-holiday-open-house",
+      "title": "Winchester 神秘屋假日夜游开放夜",
+      "title_en": "Holiday Open House at Winchester Mystery House",
+      "region": "south-bay",
+      "city": "San Jose",
+      "venue": "Winchester Mystery House",
+      "address": "525 S Winchester Blvd, San Jose, CA 95128",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "18:00",
+          "end": "21:00"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "18:00",
+          "end": "21:00"
+        }
+      ],
+      "price": "成人 $25，儿童 $15",
+      "free": false,
+      "family": false,
+      "outdoor": false,
+      "tags": [
+        "历史建筑",
+        "假日",
+        "夜游"
+      ],
+      "desc": "官方页列明 12月26至30日 18:00–21:00、20:00 最后入场。自助逛一二层节日布置的维多利亚宅邸，票含热可可与 Oddities Market 入场。",
+      "url": "https://winchestermysteryhouse.com/holidays/",
+      "link_type": "event",
+      "source": "Winchester Mystery House"
+    },
+    {
+      "id": "ano-nuevo-elephant-seal-walks",
+      "title": "Año Nuevo 象海豹繁殖季导览徒步",
+      "title_en": "Elephant Seal Guided Walks at Año Nuevo State Park",
+      "region": "peninsula",
+      "city": "Pescadero",
+      "venue": "Año Nuevo State Park",
+      "address": "1 New Years Creek Road, Pescadero, CA 94060",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": null
+        },
+        {
+          "date": "2026-12-27",
+          "start": null
+        },
+        {
+          "date": "2027-01-02",
+          "start": null
+        },
+        {
+          "date": "2027-01-03",
+          "start": null
+        }
+      ],
+      "time_note": "须经 ReserveCalifornia 预约具体场次",
+      "price": "票价待确认",
+      "free": false,
+      "family": false,
+      "outdoor": true,
+      "tags": [
+        "野生动物",
+        "徒步",
+        "海岸"
+      ],
+      "desc": "加州州立公园官方页：2026年12月15日至2027年3月31日每日仅限导览进入保护区看象海豹，3–4 英里中等强度沙丘徒步，周末名额紧俏须提早预约。",
+      "url": "https://www.parks.ca.gov/?page_id=523",
+      "link_type": "event",
+      "source": "Año Nuevo State Park"
+    },
+    {
+      "address": "1000 Oak Street, Oakland, CA",
+      "city": "Oakland",
+      "desc": "加州艺术、历史与自然科学展厅，以及 Great Hall 的特展，当日均免费入场。建议提前在线预约入场时段以减少等候，现场票在中层售票台先到先得；也可以逛本地手作商店和花园。",
+      "family": false,
+      "free": true,
+      "id": "omca-first-sunday-jan-3",
+      "link_type": "event",
+      "outdoor": false,
+      "price": "免费",
+      "region": "east-bay",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "end": "17:00",
+          "start": "11:00"
+        }
+      ],
+      "source": "OMCA 官网",
+      "tags": [
+        "博物馆",
+        "加州艺术",
+        "自然科学"
+      ],
+      "title": "OMCA 每月首个周日免费入场日",
+      "title_en": "First Sundays at OMCA",
+      "url": "https://secure.museumca.org/323/15524",
+      "venue": "Oakland Museum of California (OMCA)"
+    },
+    {
+      "address": "200 Larkin Street, San Francisco, CA 94102",
+      "city": "San Francisco",
+      "desc": "免费入场日结合 Ruth Asawa 日：10:00–16:00 随到随做的艺术活动、10:30–16:00 博物馆麻将（含教学）、11:00 与 13:00 家庭故事时间，以及 Ha Chong-Hyun 回顾展导览。",
+      "family": true,
+      "free": true,
+      "id": "asian-art-museum-ruth-asawa-day",
+      "link_type": "event",
+      "outdoor": false,
+      "price": "免费入场",
+      "region": "sf",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "end": "16:00",
+          "start": "10:30"
+        }
+      ],
+      "source": "Asian Art Museum 官网",
+      "tags": [
+        "博物馆",
+        "手工",
+        "麻将"
+      ],
+      "title": "亚洲艺术博物馆 Ruth Asawa 日与麻将",
+      "title_en": "Sundays at the Asian Art Museum: Ruth Asawa Day",
+      "url": "https://calendar.asianart.org/event/sundays-at-the-asian-art-museum-january-3/",
+      "venue": "Asian Art Museum"
+    },
+    {
+      "id": "merry-meritage-ice-rink",
+      "title": "纳帕 Merry Meritage 户外滑冰场",
+      "title_en": "Merry Meritage Ice Skating",
+      "region": "north-bay",
+      "city": "Napa",
+      "venue": "The Meritage Resort and Spa, Village Lawn",
+      "address": "875 Bordeaux Way, Napa, CA 94558",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "11:00",
+          "end": "22:00"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "11:00",
+          "end": "22:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "11:00",
+          "end": "22:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "11:00",
+          "end": "22:00"
+        }
+      ],
+      "time_note": "11:00-22:00，90 分钟一场",
+      "price": "$20 起，含冰鞋",
+      "free": false,
+      "family": false,
+      "outdoor": true,
+      "tags": [
+        "滑冰",
+        "节庆",
+        "酒乡"
+      ],
+      "desc": "纳帕谷大型户外冰场，12/18 至 1/3 每日开放，旁有 40 英尺圣诞树与火坑。90 分钟场次含冰鞋，12 岁及以下助滑器另加 $10，1/3 为最后一日，建议线上订场。",
+      "url": "https://www.meritageresort.com/experience/event-calendar/ice-skating/",
+      "link_type": "event",
+      "source": "The Meritage Resort and Spa"
+    },
+    {
+      "id": "raise-red-lantern-roxie",
+      "title": "《大红灯笼高高挂》4K修复版放映",
+      "title_en": "Raise the Red Lantern (4K Restoration)",
+      "region": "sf",
+      "city": "San Francisco",
+      "venue": "Roxie Theater",
+      "address": "3117 16th St, San Francisco, CA 94103",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "12:45",
+          "end": "14:50"
+        }
+      ],
+      "price": "$11起",
+      "free": false,
+      "family": false,
+      "outdoor": false,
+      "tags": [
+        "电影",
+        "华语文化"
+      ],
+      "desc": "张艺谋1991年经典《大红灯笼高高挂》4K修复版单场放映，国语原声配英文字幕，修复由乌迪内远东电影节主持、张艺谋监督完成。购票输入旦夕书店优惠码 AMOMENTBOOKS 可享8折，片长2小时5分钟。",
+      "url": "https://bayareahuman.org/e/evt-b6c0ffe9",
       "link_type": "event",
       "source": "湾区人文 bayareahuman.org"
     },
     {
-      "id": "made-found-japantown-market",
-      "title": "MADE + FOUND 日本城手作节日市集",
-      "title_en": "MADE + FOUND Artist & Makers Holiday Market",
-      "region": "sf",
-      "city": "San Francisco",
-      "venue": "KOHO Creative Hub, Japan Center East Mall 2F",
-      "address": "1675 Post St, San Francisco, CA 94115",
+      "id": "nike-missile-site-open-house",
+      "title": "耐克导弹基地开放日与故事分享",
+      "title_en": "Nike Missile Site Open House & Storytelling",
+      "region": "north-bay",
+      "city": "Sausalito",
+      "venue": "Nike Missile Site SF-88",
+      "address": "Field Rd, Sausalito, CA 94965",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "start": "12:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "12:00",
-          "end": "17:00"
+          "date": "2027-01-02",
+          "start": "12:30",
+          "end": "15:30"
         }
       ],
-      "price": "免费入场（风吕敷工作坊 $25，折纸和平鹤建议捐赠 $10）",
+      "price": "免费",
+      "free": true,
+      "family": false,
+      "outdoor": true,
+      "tags": [
+        "历史",
+        "开放日"
+      ],
+      "desc": "马林岬角 SF-88 基地每月第一个周六开放，是全美唯一修复完成的冷战防空导弹发射场，可近距离看导弹设备、听老兵与护林员讲基地故事。从访客中心停车场步行约四分之一英里上坡路，雨天取消。",
+      "url": "https://bayareahuman.org/e/evt-586478de",
+      "link_type": "event",
+      "source": "湾区人文 bayareahuman.org"
+    },
+    {
+      "id": "youth-guzheng-concert-great-star",
+      "title": "《明日之弦》青少年古筝音乐会",
+      "region": "sf",
+      "city": "San Francisco",
+      "venue": "Great Star Theater 大明星剧院",
+      "address": "636 Jackson St, San Francisco, CA 94133",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "14:00",
+          "end": "16:00"
+        }
+      ],
+      "price": "免费，需预约",
       "free": true,
       "family": false,
       "outdoor": false,
       "tags": [
-        "节日市集",
-        "日本城",
-        "手作"
+        "音乐",
+        "华语文化",
+        "古筝"
       ],
-      "desc": "KOHO 在日本城办的两日市集，30 多位日裔与亚太裔手作人、艺术家和小商家，并扩展到街区店铺集章。现场有和纸拼贴、折纸和平鹤等工作坊、乐队与 DJ，东区商场二楼设免费礼品包装站。",
-      "url": "https://bayareahuman.org/e/evt-51632a6e",
+      "desc": "一年一度的青少年古筝音乐会，由古筝教育家房奕老师的学生登台，从初学者到青年演奏者，在唐人街大明星剧院展示一年的学习成果。免费入场，需提前在活动页预约。",
+      "url": "https://bayareahuman.org/e/evt-0a6a52b7",
       "link_type": "event",
       "source": "湾区人文 bayareahuman.org"
     }
   ],
   "notes": [
     {
-      "title": "本期来源配比",
-      "body": "共 45 条：场馆/主办方/市府官网等 28 条、Ticketmaster 7 条（15.6%，无 API key，用公开球队/艺人页核实）、湾区人文 4 条、Eventbrite 2 条、Humanitix 1 条、Marin Mommies 相关 2 条、Sac Cultural Hub 1 条；Funcheap 0 条（在 13% 封顶内）、Luma 0 条。沿用灯会与胡桃夹子多为主办方官网条目，去重时优先官方详情页，聚合源份额因此低于目标配比，未硬凑。区域：旧金山 13、东湾 10、南湾 11、半岛 7、北湾 4。"
+      "title": "来源配比",
+      "body": "共 45 条：场馆/主办方/官方官网约 27 条、Ticketmaster 6 条（13.3%，无 API key，用公开艺人/球队/场馆页核实）、湾区人文 4 条（含 Chabot 沿用条目）、Eventbrite 2 条、DoTheBay 1 条、SF Station 1 条、510 Families 1 条、Visit Silicon Valley 1 条、Humanitix 1 条、Marin Mommies 1 条；Funcheap 最终 0 条（13% 封顶内，其线索取官网/湾区人文版）、Luma 0 条。跨年窗口灯会与收官演出多为主办方官网条目，去重优先官方详情页，聚合源份额低于目标配比，未硬凑。区域：旧金山 13（28.9%）、东湾 10（22.2%）、南湾 10（22.2%）、半岛 6（13.3%）、北湾 6（13.3%）。免费 13、亲子 18、listing 11（24.4%）。"
     },
     {
       "title": "逐源产出",
-      "body": "Tier 1：Ticketmaster 候选 16 推荐 5 条新增（49 人目标日无湾区主场，Cal/Stanford 12/26–27 无主场，12/26 各碗赛均不在湾区）；Eventbrite 候选 9 推荐 2；Luma 候选 4 推荐 0（科技、邀请制、线上或小型工坊）；SF Station 候选 11 推荐 1；DoTheBay 候选 7 推荐 0（重复或时间冲突）；Visit Silicon Valley 候选 6 推荐 0（已覆盖、窗口外或超出五区）；510 Families 候选 12 推荐 1；Bay Area Kid Fun 候选 7 推荐 0（已覆盖或目标日时间未核实）；Funcheap 限额评估 5 推荐 1（Winter Walk，最终取官网版）。Tier 2（候选/净推荐）：sanjose.org 与 Team San Jose 场馆 3/3；SJPL 4/0（分馆小型节目）；SJ Downtown 2/0（沿用且 Downtown Ice 暂停）；SF Travel 6/1；Visit Oakland 5/0（OMCA 计入观察名单）；Berkeley 市/图书馆 8/0（小型活动或已满）；SFPL 0/0（Kwanzaa 在 12/28）；SF Rec and Park 0/0；博物馆/场馆观察名单 17/10（Stanford Live 未见目标日演出）；Humanitix 6/1；DICE 5/0；Resident Advisor 7/0；Meetup 7/0（无明确跟踪群组名单）；Marin Mommies 10/1；Mommy Poppins 8/0；Kids Out and About San Jose 6/0；MarinBuzz 3/0（目标周末常规邮件未发布）；BayList 0/0（页面停在十一月）；COYOTE 0/0（最新一期只到 12/16）；Secret SF 8/0；7x7 16/0；Eddie's List 0/0（拿不到免费邮件）；Google Events via SerpApi 0/0（付费兜底未确认、未使用）。最终 45 条因跨源去重与上限另砍 7 条已核实推荐。"
+      "body": "Tier 1（候选/推荐）：Ticketmaster 28/9（Cal、Stanford 男篮 1/2 均客场，Sketchfest 1/14 才开始）；Eventbrite 10/2；Luma 6/0（窗口内无合格公开活动，1 月活动多在 1/6 以后）；SF Station 15/1；DoTheBay 14/2；Visit Silicon Valley 5/1；510 Families 9/1（Fool La La 12/26 已售罄）；Bay Area Kid Fun 11/2；Funcheap 16/4（限额，Castro Art Mart 经核已暂停至 2027 年 4 月未收，polar plunge 在 1/1 不在窗口）。Tier 2：博物馆/场馆观察名单产出 Circus Bella、亚洲艺术、OMCA、Winchester、Año Nuevo、Napa 冰场、Santa Rosa 灯光步道等；SF Symphony 假日季 12/23 结束、SFJAZZ/SF Opera/ACT/Stanford Live/Cal Performances/Berkeley Rep/Lesher/Blue Note/Uptown/Broadway San Jose/Fox Redwood City 目标日无演出；sanjose.org 与 Team San Jose 无新项，SJPL 仅分馆常规小活动，SJ Downtown/SF Travel/Visit Oakland/Berkeley 市与图书馆/SFPL/SF Rec and Park 无新增合格项；Humanitix 沿用 1 条，DICE/Resident Advisor 俱乐部夜无可打开单页核时间，Meetup 无明确跟踪群组，Marin Mommies 沿用 1 条，Mommy Poppins/Kids Out and About San Jose/MarinBuzz 无新合格项，BayList 停在 11 月，COYOTE 最新一期只到 12/23，Secret SF 线索 1 条，7x7 重复，Eddie's List 免费版仅邮件未订阅拿不到，Google Events via SerpApi 为付费兜底未确认未使用。最终 45 条因上限砍掉已核实推荐包括探索馆 Glow 收官、Four Tet、RÜFÜS DU SOL、勇士 1/2 对篮网、鲨鱼 1/2 对枫叶、Gilroy Gardens 北极之夜、儿童发现博物馆乐高、de Young 法老特展等。"
     },
     {
       "title": "湾区人文逐条核对",
-      "body": "当期清单与日历、ICS 核对后，落在 12/19、20、26、27 的不重复活动共 11 条：收录 4 条（Chabot WinterFest、Tulipland 节日市集、MADE + FOUND 日本城市集、Coyote Hills 普通话观鸟）；已被其他来源覆盖 2 条（狄更斯圣诞市集由主办方官网条目覆盖、IlluminOdyssey 由 CuriOdyssey 官网条目覆盖）；未收录 5 条：Boro 织补工作坊（小场工作坊、名额未标，45 条上限下砍掉）、Winter Outpost（同日市集饱和中规模最小）、Ocean Avenue 冬日仙境（3 小时、无具体节目信息）、RISO 社区派对（规模过小）、短片《喝茶吧》（46 分钟小书店单场）。发布前已用其周末清单对最终清单做覆盖核对，无其他漏检。"
+      "body": "2026-12-21 实查首页（标注 2026-12-21 至 2027-01-03）、周速览与 ICS 全文，三源一致；1/2–1/3 已在覆盖内，1/3 除两条长展外无单日活动。落在 12/26、27、1/2、1/3 的不重复活动共 7 条：收录 3 条（《大红灯笼高高挂》4K、耐克导弹基地开放日、《明日之弦》古筝音乐会）；已被其他来源覆盖 3 条（IlluminOdyssey 由 CuriOdyssey 官网条目覆盖、Chabot WinterFest 为沿用条目、Winter Walk 由 Visit Union Square 官网条目覆盖）；未收录 1 条：12/27 新年目标分享会（神经多样性/2E 家庭垂直小场，1 小时、场馆仅地址无名称，45 条上限与人工精选配比下砍掉）。发布前已用其清单对最终清单做覆盖核对，无其他漏检。"
     },
     {
       "title": "未收录与限制",
-      "body": "加州科学院冬季科学季已剔除：官网当前页无可确认的 2026 档期与票价，旧新闻稿日期不能移用。因 45 条上限砍掉的已核实推荐包括 HYPROV、Fool La La、SFMOMA 亲子工作室、Thrive City Kwanzaa、SJMA 竖琴音乐会等。Ticketmaster 等来源页未显示单场官方票面价的条目标票价待确认，未用转售价冒充。Glowfari 与 Lightscape 官网日历未以文本完整渲染，目标日另经转述官网日历的页面交叉核对（Glowfari 12/24–25 关闭，Lightscape 12/18–23 与 12/25–29 开放）；旧金山芭蕾 12/19 按官网日历口径为 14:00 与 19:00 两场。"
+      "body": "奥克兰 Kwanzaa 社区庆祝 Eventbrite 已售罄，未收录；Glowfari 12/26–27 二手信息称可能售罄、官网未确证，条目已提醒查余票。Great America WinterFest 不存在（2026 赛季 11/1 结束）；Six Flags WinterFest 官网只写 11/27–1/3 指定夜晚、日历未渲染具体开放日，未收。Filoli、Glowfari、Lightscape、圣何塞灯会、CuriOdyssey 等目标日为官网档期减闭馆日口径。Ticketmaster 未显示单场官方票面价者标票价待确认或注明二手价浮动。"
     }
   ]
 }
